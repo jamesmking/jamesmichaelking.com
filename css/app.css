@@ -88,6 +88,10 @@
   font-weight: 700;
 }
 
+.panel__name-mid {
+  font-weight: 500;
+}
+
 /* Content */
 
 .main,
